@@ -1,0 +1,42 @@
+{
+  "name": "Racing Dash",
+  "description": "Official iPhone downloads and updates for Racing Dash.",
+  "website": "https://github.com/juraj-szarka/racing-dash-downloads",
+  "iconURL": "https://raw.githubusercontent.com/juraj-szarka/racing-dash-downloads/main/ios-icon.png",
+  "apps": [
+    {
+      "name": "Racing Dash",
+      "bundleIdentifier": "sk.racingdash.app",
+      "developerName": "Racing Dash",
+      "localizedDescription": "Record drives, explore roads and compare driving stats with friends.",
+      "iconURL": "https://raw.githubusercontent.com/juraj-szarka/racing-dash-downloads/main/ios-icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.18.1",
+          "buildVersion": "36",
+          "date": "2026-12-07",
+          "localizedDescription": "Profiles now show estimated kilometers of unique roads explored. Community and event leaderboards have more sorting and filter options.",
+          "downloadURL": "https://github.com/juraj-szarka/racing-dash-downloads/releases/download/ios-v0.18.1/Racing-Dash-0.18.1.ipa",
+          "size": 11642713,
+          "sha256": "6acde2fba33e9ceba128de484792d75cd79823f2b61f6cc1d485f18d77a4b5c8",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Racing Dash sa pripája k BLE OBD-II adaptéru v aute.",
+          "NSBluetoothPeripheralUsageDescription": "Racing Dash sa pripája k BLE OBD-II adaptéru v aute.",
+          "NSFaceIDUsageDescription": "Allow RacingDash to access your Face ID biometric data.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Racing Dash nahráva jazdy a zdieľa živú polohu s priateľmi aj na pozadí.",
+          "NSLocationAlwaysUsageDescription": "Allow RacingDash to access your location",
+          "NSLocationWhenInUseUsageDescription": "Racing Dash potrebuje polohu na záznam trasy a prichytávanie na cestu.",
+          "NSMotionUsageDescription": "Allow RacingDash to detect your current motion activity",
+          "NSPhotoLibraryUsageDescription": "Racing Dash použije vybratú fotku ako tvoju profilovú fotku."
+        }
+      }
+    }
+  ],
+  "news": []
+}
